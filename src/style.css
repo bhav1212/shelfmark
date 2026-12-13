@@ -1,0 +1,97 @@
+:root {
+	background: #e7ddd0;
+	color: #422f32;
+	font:
+		17px / 1.5 Georgia,
+		serif;
+}
+main {
+	max-width: 980px;
+	margin: 28px auto;
+	padding: 0 20px;
+}
+header {
+	border-bottom: 5px double #734e50;
+}
+h1 {
+	font-size: clamp(54px, 9vw, 100px);
+	line-height: 1;
+	margin: 0;
+	font-weight: 500;
+	letter-spacing: -0.06em;
+}
+.spread {
+	display: grid;
+	grid-template-columns: 1.35fr 1fr;
+	gap: 40px;
+}
+section label,
+#read label {
+	display: block;
+	margin: 9px 0;
+}
+button,
+input,
+textarea,
+select {
+	font: inherit;
+	max-width: 100%;
+}
+textarea {
+	width: 95%;
+	background: #fffcf2;
+}
+button {
+	padding: 7px 12px;
+	border: 1px solid #784853;
+	background: #663843;
+	color: white;
+	cursor: pointer;
+	margin: 4px;
+}
+aside {
+	text-align: center;
+	border-left: 1px solid #ab9589;
+}
+#slip svg {
+	display: block;
+	margin: auto;
+	max-width: 70%;
+	height: auto;
+	max-height: 560px;
+}
+button:disabled {
+	opacity: 0.5;
+}
+@media (max-width: 640px) {
+	.spread {
+		grid-template-columns: 1fr;
+		gap: 4px;
+	}
+	aside {
+		border: 0;
+	}
+}
+@media print {
+	body,
+	main,
+	.spread,
+	aside {
+		margin: 0;
+		padding: 0;
+		background: white;
+		display: block;
+		border: 0;
+	}
+	header,
+	section,
+	aside h2,
+	aside button {
+		display: none;
+	}
+	#slip svg {
+		max-width: none;
+		max-height: none;
+		width: 60mm;
+	}
+}
